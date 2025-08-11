@@ -1,0 +1,5 @@
+{
+  "name": "prohaul-mvp",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"]
+}
